@@ -1,3 +1,11 @@
+"""
+Nama    : Syazwani
+NIM     : F1D02310140
+Kelas   : D
+
+TUGAS 2 WEEK 4 - Kalkulator dengan Event Handling
+"""
+
 import sys
 from PySide6.QtWidgets import (
     QApplication, QMainWindow, QWidget,
